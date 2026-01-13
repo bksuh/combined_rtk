@@ -61,8 +61,8 @@ def generate_launch_description():
             'mountpoint': 'RTK-RTCM32',               # Mountpoint on the NTRIP caster
             'ntrip_version': 'None',                 # Optional NTRIP version
             'authenticate': True,                    # Use authentication (username/password)
-            'username': 'bokeonsuh1',  # Auth username
-            'password': 'ngii',              # Auth password
+            'username': 'FILL OUT',  # Auth username
+            'password': 'FILL OUT',              # Auth password
             'ssl': False,                            # SSL not used
             'cert': 'None',                          # No client certificate
             'key': 'None',                           # No client key
